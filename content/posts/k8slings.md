@@ -1,5 +1,5 @@
 +++
-date = '2026-12-04T12:00:00+02:00'
+date = '2026-12-04T07:00:00+02:00'
 draft = false
 title = 'k8slings: learn Kubernetes by fixing broken manifests'
 description = 'A Rustlings-style course for Kubernetes: small broken manifests, a local kind cluster, and a CLI that tells you when you got it right.'
